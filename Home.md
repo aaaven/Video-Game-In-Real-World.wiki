@@ -53,18 +53,18 @@ This projection mapping project will be built up on previous processing sketch a
 * [Arduino Leonardo](https://www.arduino.cc/en/Guide/ArduinoLeonardoMicro)
 
 **课堂内容:**  
-* Button Status  
-* Sensor Readings  
-* Conditionals in Arduino  
-* Arduino Leonardo Key &Mouse library  
-* Physical interface design and making  
+* Button Status
+* Sensor Readings
+* Conditionals in Arduino
+* Arduino Leonardo Key &Mouse library
+* Physical interface design and making
 
-* 开关状态读取  
-* 感应器数据读取  
-* Arduino条件语句  
-* Arduino Leonardo 键盘鼠标控制库  
-* 物理交互替代键盘鼠标交互  
-* 物理交互界面设计和制作  
+* 开关状态读取
+* 感应器数据读取 
+* Arduino条件语句
+* Arduino Leonardo 键盘鼠标控制库
+* 物理交互替代键盘鼠标交互
+* 物理交互界面设计和制作
 
 ###专题4:
 ####整合设计
