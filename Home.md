@@ -58,7 +58,6 @@ This projection mapping project will be built up on previous processing sketch a
 * Conditionals in Arduino
 * Arduino Leonardo Key and Mouse library
 * Physical interface design and making
-
 * 开关状态读取
 * 感应器数据读取 
 * Arduino条件语句
